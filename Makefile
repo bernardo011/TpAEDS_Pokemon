@@ -1,5 +1,5 @@
 CC = gcc
-CFLAGS = -Wall -Wextra -g
+CFLAGS = -Wall -Wextra -g -D__USE_MINGW_ANSI_STDIO=1
 
 TARGET = programa
 

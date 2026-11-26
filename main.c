@@ -4,7 +4,7 @@
 #include <stdio.h>
 
 int main (){
-    PokeCenter NovoPokeCenter;
+    static PokeCenter NovoPokeCenter;
     InicializaPokeCenter (&NovoPokeCenter);
     int i = 1;
     while (i){

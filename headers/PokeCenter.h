@@ -10,6 +10,6 @@ typedef struct pokecenter {
 void InicializaPokeCenter (PokeCenter *NovoPokeCenter);
 void OrdenaSelectionSort (PokeCenter *NovoPokeCenter);
 void OrdenaShellSort (PokeCenter *NovoPokeCenter);
-int ComparaPokemon (Pokemon *A, Pokemon *B, int *comp);
+int ComparaPokemon (Pokemon *A, Pokemon *B, long long int *comp);
 
 #endif

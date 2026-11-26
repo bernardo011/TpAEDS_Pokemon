@@ -49978,4 +49978,23 @@
 | Poder: 100 | Pokémon: Zapdos          | Tipo: Eletrico        | Pokedex: 145  | 
 | Poder: 100 | Pokémon: Zapdos          | Tipo: Eletrico        | Pokedex: 145  | 
 | Poder: 100 | Pokémon: Moltres         | Tipo: Fogo            | Pokedex: 146  | 
-| Poder: 100 | Pokémon: Dratini         | Tipo: Dragao          | Pokedex: 147 
+| Poder: 100 | Pokémon: Dratini         | Tipo: Dragao          | Pokedex: 147  | 
+| Poder: 100 | Pokémon: Dratini         | Tipo: Dragao          | Pokedex: 147  | 
+| Poder: 100 | Pokémon: Dratini         | Tipo: Dragao          | Pokedex: 147  | 
+| Poder: 100 | Pokémon: Dratini         | Tipo: Dragao          | Pokedex: 147  | 
+| Poder: 100 | Pokémon: Dragonair       | Tipo: Dragao          | Pokedex: 148  | 
+| Poder: 100 | Pokémon: Dragonair       | Tipo: Dragao          | Pokedex: 148  | 
+| Poder: 100 | Pokémon: Dragonair       | Tipo: Dragao          | Pokedex: 148  | 
+| Poder: 100 | Pokémon: Dragonite       | Tipo: Dragao          | Pokedex: 149  | 
+| Poder: 100 | Pokémon: Dragonite       | Tipo: Dragao          | Pokedex: 149  | 
+| Poder: 100 | Pokémon: Dragonite       | Tipo: Dragao          | Pokedex: 149  | 
+| Poder: 100 | Pokémon: Mewtwo          | Tipo: Psiquico        | Pokedex: 150  | 
+| Poder: 100 | Pokémon: Mewtwo          | Tipo: Psiquico        | Pokedex: 150  | 
+| Poder: 100 | Pokémon: Mewtwo          | Tipo: Psiquico        | Pokedex: 150  | 
+| Poder: 100 | Pokémon: Mewtwo          | Tipo: Psiquico        | Pokedex: 150  | 
+| Poder: 100 | Pokémon: Mewtwo          | Tipo: Psiquico        | Pokedex: 150  | 
+| Poder: 100 | Pokémon: Mewtwo          | Tipo: Psiquico        | Pokedex: 150  | 
+| Poder: 100 | Pokémon: Mewtwo          | Tipo: Psiquico        | Pokedex: 150  | 
+| Poder: 100 | Pokémon: Mewtwo          | Tipo: Psiquico        | Pokedex: 150  | 
+| Poder: 100 | Pokémon: Mew             | Tipo: Psiquico        | Pokedex: 151  | 
+| Poder: 100 | Pokémon: Mew             | Tipo: Psiquico        | Pokedex: 151  | 

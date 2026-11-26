@@ -35,8 +35,8 @@ void OrdenaSelectionSort (PokeCenter *NovoPokeCenter){
         return;
     else {
         printf("\n=== ORDENANDO A LISTA COM SELECTION SORT ===\n");
-        int comp = 0; 
-        int trocas = 0;
+        long long int comp = 0; 
+        long long int trocas = 0;
         clock_t inicio, fim;
         double tempo_total;
         inicio = clock();
@@ -54,7 +54,7 @@ void OrdenaSelectionSort (PokeCenter *NovoPokeCenter){
         }
         fim = clock();
         tempo_total = (double)(fim-inicio)/CLOCKS_PER_SEC;
-        printf("\nTempo de execução %.5f segundos\nTotal de comparações: %d\nTotal de trocas: %d\n", tempo_total, comp, trocas);
+        printf("\nTempo de execução %.5f segundos\nTotal de comparações: %lld\nTotal de trocas: %lld\n", tempo_total, comp, trocas);
     }
 }
 
@@ -63,8 +63,8 @@ void OrdenaShellSort (PokeCenter *NovoPokeCenter){
         return;
     else {
         printf("\n=== ORDENANDO A LISTA COM SHELLSORT ===\n");
-        int comp = 0;
-        int trocas = 0;
+        long long int comp = 0;
+        long long int trocas = 0;
         clock_t inicio, fim;
         double tempo_total;
         inicio = clock();
@@ -92,11 +92,11 @@ void OrdenaShellSort (PokeCenter *NovoPokeCenter){
         }
         fim = clock();
         tempo_total = (double)(fim-inicio)/CLOCKS_PER_SEC;
-        printf("\nTempo de execução %.5f segundos\nTotal de comparações: %d\nTotal de trocas: %d\n", tempo_total, comp, trocas);
+        printf("\nTempo de execução %.5f segundos\nTotal de comparações: %lld\nTotal de trocas: %lld\n", tempo_total, comp, trocas);
     }
 }
 
-int ComparaPokemon (Pokemon *A, Pokemon *B, int *comp){
+int ComparaPokemon (Pokemon *A, Pokemon *B, long long int *comp){
     if (A -> poder > B -> poder){ 
         (*comp)++;
         return 1;

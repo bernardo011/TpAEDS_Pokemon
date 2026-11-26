@@ -35,7 +35,8 @@ void OrdenaSelectionSort (PokeCenter *NovoPokeCenter){
         return;
     else {
         printf("\n=== ORDENANDO A LISTA COM SELECTION SORT ===\n");
-        int comp, trocas;
+        int comp = 0; 
+        int trocas = 0;
         clock_t inicio, fim;
         double tempo_total;
         inicio = clock();
@@ -43,7 +44,7 @@ void OrdenaSelectionSort (PokeCenter *NovoPokeCenter){
             int menor = i;
             for (int j = i+1; j<NovoPokeCenter -> Pokemons.Ultimo; j++){
                 comp++;
-                if (NovoPokeCenter -> Pokemons.MochilaPokemon[j].poder < NovoPokeCenter -> Pokemons.MochilaPokemon[menor].poder){
+                if (NovoPokeCenter -> Pokemons.MochilaPokemon[j].poder < NovoPokeCenter -> Pokemons.MochilaPokemon[menor].poder || (NovoPokeCenter -> Pokemons.MochilaPokemon[j].poder == NovoPokeCenter -> Pokemons.MochilaPokemon[menor].poder && NovoPokeCenter -> Pokemons.MochilaPokemon[j].pokedex < NovoPokeCenter -> Pokemons.MochilaPokemon[menor].pokedex)){
                     menor = j;
                 }  
             }
@@ -54,6 +55,57 @@ void OrdenaSelectionSort (PokeCenter *NovoPokeCenter){
         }
         fim = clock();
         tempo_total = (double)(fim-inicio)/CLOCKS_PER_SEC;
-        printf("\nTempo de execução %f segundos\nTotal de comparações: %d\nTotal de trocas: %d\n", tempo_total, comp, trocas);
+        printf("\nTempo de execução %.5f segundos\nTotal de comparações: %d\nTotal de trocas: %d\n", tempo_total, comp, trocas);
     }
+}
+
+void OrdenaShellSort (PokeCenter *NovoPokeCenter){
+    if (PokeListaEVazia(&NovoPokeCenter -> Pokemons))
+        return;
+    else {
+        printf("\n=== ORDENANDO A LISTA COM SHELLSORT ===\n");
+        int comp = 0;
+        int trocas = 0;
+        clock_t inicio, fim;
+        double tempo_total;
+        inicio = clock();
+        int i, j;
+        int h = 1;
+        Pokemon aux;
+        while  (h < NovoPokeCenter -> TotalPokemons){
+            h = h*3+1;
+        }
+        while (h!=1){            
+            h = h/3;
+            for (i = h; i < NovoPokeCenter -> TotalPokemons; i++){
+                aux = NovoPokeCenter->Pokemons.MochilaPokemon[i];
+                j = i;
+                while (ComparaPokemon(&NovoPokeCenter -> Pokemons.MochilaPokemon[j-h], &aux, &comp)){
+                    trocas++;
+                    NovoPokeCenter -> Pokemons.MochilaPokemon[j] = NovoPokeCenter -> Pokemons.MochilaPokemon[j-h];
+                    j-=h;
+                    if (j<h) 
+                        break;
+                }
+                trocas++;
+                NovoPokeCenter -> Pokemons.MochilaPokemon[j] = aux;
+            }
+        }
+        fim = clock();
+        tempo_total = (double)(fim-inicio)/CLOCKS_PER_SEC;
+        printf("\nTempo de execução %.5f segundos\nTotal de comparações: %d\nTotal de trocas: %d\n", tempo_total, comp, trocas);
+    }
+}
+
+int ComparaPokemon (Pokemon *A, Pokemon *B, int *comp){
+    if (A -> poder > B -> poder){ 
+        (*comp)++;
+        return 1;
+    }
+    if (A -> poder == B -> poder){
+        (*comp)+=3;
+        return A -> pokedex > B -> pokedex;
+    }
+    (*comp)+=2;
+    return 0;
 }

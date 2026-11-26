@@ -1,7 +1,7 @@
 #include <stdio.h>
 #ifndef POKELISTA_H
 #define POKELISTA_H
-#define MAX 50000
+#define MAX 70000
 #include "Pokemon.h"
 
 typedef struct pokelista {

@@ -17,8 +17,8 @@ void InicializaPokeCenter (PokeCenter *NovoPokeCenter){
         char nome[50];
         char tipo[50];
         fscanf(arq, "%d", &NovoPokeCenter -> TotalPokemons);
-        if (NovoPokeCenter -> TotalPokemons > 100000){
-            printf("O número de pokémons no arquivo de entrada excede a capacidade máxima do algoritmo (10.000).\n");
+        if (NovoPokeCenter -> TotalPokemons > 70000){
+            printf("O número de pokémons no arquivo de entrada excede a capacidade máxima do algoritmo (70.000).\n");
         } else {
             while (fscanf(arq, "%d %s %s %d", &pokedex, nome, tipo, &poder) == 4){
                 InicializaPokemon (&Lucario, pokedex, nome, tipo, poder);
@@ -43,8 +43,7 @@ void OrdenaSelectionSort (PokeCenter *NovoPokeCenter){
         for (int i = 0; i < NovoPokeCenter -> Pokemons.Ultimo - 1       ; i++){
             int menor = i;
             for (int j = i+1; j<NovoPokeCenter -> Pokemons.Ultimo; j++){
-                comp++;
-                if (NovoPokeCenter -> Pokemons.MochilaPokemon[j].poder < NovoPokeCenter -> Pokemons.MochilaPokemon[menor].poder || (NovoPokeCenter -> Pokemons.MochilaPokemon[j].poder == NovoPokeCenter -> Pokemons.MochilaPokemon[menor].poder && NovoPokeCenter -> Pokemons.MochilaPokemon[j].pokedex < NovoPokeCenter -> Pokemons.MochilaPokemon[menor].pokedex)){
+                if (ComparaPokemon(&NovoPokeCenter -> Pokemons.MochilaPokemon[menor], &NovoPokeCenter-> Pokemons.MochilaPokemon[j], &comp)){
                     menor = j;
                 }  
             }

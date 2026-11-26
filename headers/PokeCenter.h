@@ -1,6 +1,6 @@
 #ifndef POKECENTER_H
 #define POKECENTER_H
-#include "PokeLista.h"
+#include "../headers/PokeLista.h"
 
 typedef struct pokecenter {
     int TotalPokemons;

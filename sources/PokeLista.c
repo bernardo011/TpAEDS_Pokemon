@@ -1,5 +1,5 @@
-#include "PokeLista.h"
-#include "Pokemon.h"
+#include "../headers/PokeLista.h"
+#include "../headers/Pokemon.h"
 #include <stdio.h>
 
 void InicializaPokeLista (PokeLista *NovaPokeLista){

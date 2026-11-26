@@ -1,6 +1,6 @@
-#include "PokeCenter.h"
-#include "PokeLista.h"
-#include "Pokemon.h"
+#include "headers/PokeCenter.h"
+#include "headers/PokeLista.h"
+#include "headers/Pokemon.h"
 #include <stdio.h>
 
 int main (){

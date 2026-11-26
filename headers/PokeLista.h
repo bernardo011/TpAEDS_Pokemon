@@ -2,7 +2,7 @@
 #ifndef POKELISTA_H
 #define POKELISTA_H
 #define MAX 70000
-#include "Pokemon.h"
+#include "../headers/Pokemon.h"
 
 typedef struct pokelista {
     Pokemon MochilaPokemon[MAX];

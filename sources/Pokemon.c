@@ -1,4 +1,4 @@
-#include "Pokemon.h"
+#include "../headers/Pokemon.h"
 #include <stdio.h>
 #include <string.h>
 

@@ -31,5 +31,6 @@ void ImprimePokeLista (PokeLista *NovaPokeLista){
         for (int i = NovaPokeLista -> Primeiro; i < NovaPokeLista -> Ultimo; i++){
             ImprimePokemon (&NovaPokeLista -> MochilaPokemon[i], arq);
         }
+        fclose (arq)
     }
 }
